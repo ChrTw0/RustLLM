@@ -1,0 +1,14 @@
+[package]
+name = "llm-graph"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+llm-core     = { path = "../llm-core" }
+serde        = { workspace = true }
+serde_json   = { workspace = true }
+async-trait  = { workspace = true }
+tokio        = { workspace = true }
+futures-util = { workspace = true }
+tokio-stream = { workspace = true }
+thiserror    = { workspace = true }

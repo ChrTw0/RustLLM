@@ -1,0 +1,15 @@
+[package]
+name = "llm-examples"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+llm-core      = { path = "../llm-core" }
+llm-providers = { path = "../llm-providers" }
+llm-rag       = { path = "../llm-rag" }
+llm-graph     = { path = "../llm-graph" }
+llm-runtime   = { path = "../llm-runtime" }
+tokio         = { workspace = true }
+futures-util  = { workspace = true }
+async-trait   = { workspace = true }
+serde_json    = { workspace = true }
